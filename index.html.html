@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yash's Profile</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; font-family:'Poppins', sans-serif; }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #800080, #8A2BE2, #8B008B, #FAEBD7);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            color: #fff;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .profile-pic {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 3px solid #fff;
+            object-fit: cover;
+            margin-bottom: 20px;
+        }
+
+        h1 { font-size: 2em; margin-bottom: 10px; text-shadow: 2px 2px 5px rgba(0,0,0,0.2); }
+        h2 { font-size: 1.5em; margin: 20px 0 10px; text-shadow: 1px 1px 4px rgba(0,0,0,0.2); }
+        p { font-size: 1em; margin-bottom: 15px; color: #f0f0f0; }
+
+        .buttons {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+        .buttons a {
+            text-decoration: none;
+            padding: 12px 25px;
+            border-radius: 30px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            color: #fff;
+            background: rgba(255,255,255,0.2);
+            backdrop-filter: blur(5px);
+        }
+
+        .buttons a:hover {
+            background: rgba(255,255,255,0.5);
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+
+        @media (max-width: 500px){
+            .buttons a { width: 80%; padding: 12px 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <img src="https://cdn.discordapp.com/attachments/1453658134210936970/1487008082599874630/IMG_20260327_140840.jpg?ex=69c793b2&is=69c64232&hm=cee232114c75e452ee94e53d9a71f8ab050c8e4141cbbf9ea1b3fb51c38206e0&" width="150">
+    <h1>Yash Godlike</h1>
+    <p>Welcome to my aesthetic profile page ✨</p>
+
+    <h2>About Me</h2>
+    <p>Hi! I am Yash, a gamer and content creator. I love making aesthetic profiles and sharing vibes online 🌌.</p>
+
+    <h2>Skills</h2>
+    <p>Editing 🎬 | Streaming 🎮 | Design 🎨 | Coding 💻</p>
+
+    <h2>Contact Me</h2>
+    <p>DM me on Instagram or catch me live on Twitch!</p>
+
+    <div class="buttons">
+        <a href="https://www.instagram.com/arcanereignx?igsh=MWJ3eDB6YXY5NXJrcg==" target="_blank">Instagram</a>
+        <a href="https://steamcommunity.com/profiles/76561198768038838/" target="_blank">Steam</a>
+        <a href="https://youtube.com/@arcanereignx?si=YdUXQ0quu4F32etV" target="_blank">YouTube</a>
+    </div>
+
+</body>
+</html>
